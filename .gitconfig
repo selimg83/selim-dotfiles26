@@ -1,0 +1,6 @@
+[user]
+	name = Selim Gomes
+	email = selimg83@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
